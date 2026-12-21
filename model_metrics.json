@@ -1,0 +1,21 @@
+{
+  "customers": 6000,
+  "selected_k": 4,
+  "silhouette": 0.6065660043883383,
+  "mean_spend_inr": 60012.805211666666,
+  "total_spend_inr": 360076831.27,
+  "mean_age": 38.0115,
+  "mean_recency": 54.261833333333335,
+  "total_orders": 94262,
+  "pca_variance_explained": 0.8761889342029814,
+  "feature_names": [
+    "Age",
+    "Log_Income",
+    "Log_Recency",
+    "Orders_12M",
+    "Log_Spend",
+    "Discount_Rate",
+    "Online_Share"
+  ],
+  "random_state": 42
+}

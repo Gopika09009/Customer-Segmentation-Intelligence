@@ -1,0 +1,14 @@
+{
+  "raw_records": 6075,
+  "cleaned_records": 6000,
+  "duplicate_customer_ids_removed": 60,
+  "invalid_records_rejected": 15,
+  "missing_values_imputed": {
+    "Age": 48,
+    "Annual_Income_INR": 72,
+    "Preferred_Category": 40
+  },
+  "remaining_missing_cells": 0,
+  "raw_columns": 14,
+  "cleaned_columns": 16
+}
